@@ -111,7 +111,7 @@ Translates complex security data into human-readable summaries by simulating a s
 1. Clone the repository
 
 ```
-git clone https://github.com/your-username/phishguard.git  
+git clone https://github.com/manish-panwarr/phising-site-detection-browser-extension.git
 cd phishguard  
 ```
 
