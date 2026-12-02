@@ -5,8 +5,6 @@ A browser extension that can detect whether a website is a phishing or malicious
 
 #PhishGuard
 
- - Advanced Phishing & Malware Detection Extension
-
 PhishGuard is a powerful browser extension that provides multi-layered defense against phishing, malware, and other malicious websites. It goes beyond basic blocklists by performing real-time, in-depth analysis of any URL to generate a comprehensive risk score and a human-readable summary.
 
 ---
@@ -120,6 +118,7 @@ cd phishguard
 * Go to your browser’s extensions page
 * Enable Developer Mode
 * Click "Load unpacked" and select the `phishguard` folder
+* Open the phising-site-detection-browser-extension folder and select the folder inside which you will see the manifest.json file.
 
 ---
 
